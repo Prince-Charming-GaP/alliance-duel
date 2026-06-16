@@ -5,7 +5,16 @@
       "Bash(sort:*)",
       "WebSearch",
       "WebFetch(domain:lastzdata.com)",
-      "WebFetch(domain:bacons-last-z-guide.fandom.com)"
+      "WebFetch(domain:bacons-last-z-guide.fandom.com)",
+      "Bash(mkdir:*)",
+      "WebFetch(domain:www.packsify.com)",
+      "WebFetch(domain:lastz.fandom.com)",
+      "WebFetch(domain:lastwarztutorial.com)",
+      "WebFetch(domain:last-z.wiki)",
+      "WebFetch(domain:lastzshooterrun.fandom.com)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(git reset *)"
     ],
     "deny": [],
     "ask": []

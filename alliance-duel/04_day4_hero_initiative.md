@@ -139,11 +139,13 @@ Enhancement Alloy is used to upgrade the stats of orange equipment without promo
 2. On Day 4, enhance equipment during Golden Hour
 3. Focus on equipment for heroes you actually use
 
-**Pro Tip: 0.2 Stars Strategy**
-- Upgrade each orange equipment piece to 0.2 stars first
+**Pro Tip: Balanced Enhancement Strategy**
+- Use Enhancement Alloy to enhance equipment at current star level
+- Spread enhancement across ALL equipment pieces first
 - This gives solid stat boosts across all equipment
-- Uses fewer resources per upgrade than pushing higher
-- Better distribution of power gains
+- Better distribution of power gains than focusing on one piece
+- Remember: Enhancement Alloy improves stats WITHIN star level
+- Power Cores promote to NEXT star level (1★→2★→3★ etc)
 
 ## Skill Books
 

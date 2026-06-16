@@ -30,6 +30,21 @@ Weekly 6-day competitive event where alliances face off in points competition ac
 
 **Quick Start:** [State Ruler - General Introduction](state-ruler/00_general_introduction.md)
 
+---
+
+### [Hero Power Guide](hero-power-guide/)
+Comprehensive guide for maximizing arena power through optimal hero training, formation composition, and strategic resource management.
+
+**Key Features:**
+- Hero training optimization (4★ priority rule, fragment management)
+- Formation composition strategies (faction bonuses, troop matching)
+- Equipment optimization (upgrade sequences, power cores, Enhancement Alloy)
+- Troop training and tier progression (single type focus)
+- Weekly resource discipline (Golden Hour, Points Sprint timing)
+- Practical action plans (weekly checklists, monthly goals)
+
+**Quick Start:** [Arena Power Optimization](hero-power-guide/arena-power-optimization.md)
+
 ## 🎯 Philosophy
 
 These guides emphasize:
